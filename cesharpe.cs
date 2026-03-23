@@ -151,14 +151,14 @@ public class Program
         cliente.AdicionarConta(cc);
         cliente.AdicionarConta(cp);
 
-        cc.Depositar(1000m);
-        cp.Depositar(2000m);
+        cc.Depositar(1000);
+        cp.Depositar(2000);
 
         List<Conta> contas = cliente.ObterContas();
         foreach (Conta c in contas)
         {
             Console.WriteLine($"Conta: {c.Numero}, Saldo: {c.Saldo}");
-            c.Sacar(300m);
+            c.Sacar(300);
             Console.WriteLine($"Após saque: {c.Saldo}");
         }
 
@@ -170,7 +170,7 @@ public class Program
 
 
         // Exercicio proposto pelo Abraham
-        cc.Transferir(cp, 500000m);
+        cc.Transferir(cp, 500000);
         Console.WriteLine($"Saldo Conta Corrente: {cc.Saldo}");
         Console.WriteLine($"Saldo Poupança: {cp.Saldo}");
 
